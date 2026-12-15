@@ -57,6 +57,16 @@ The repository is organized into the following folders:
 
 These materials demonstrate how business data was transformed into meaningful insights and communicated to stakeholders.
 
+## Power BI Dashboard
+
+### Revenue and Profit by Year 2022-2026
+
+### Lead outcome distribution
+
+### Rejected estimate value by Service
+
+### Recorded Profit by Service
+
 ## 6. Privacy and Client Confidentiality
 
 This project involved operational and financial data provided by an industry partner. To respect client confidentiality, original customer records, personal information, and sensitive business data are not included in this public repository.
